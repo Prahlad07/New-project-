@@ -1,0 +1,20 @@
+.hotspot-card {
+  transition: var(--transition);
+}
+
+.hotspot-card:hover {
+  border-color: rgba(0,212,255,0.2);
+  transform: translateY(-2px);
+}
+
+.hotspot-card.selected {
+  border-color: rgba(0,212,255,0.4);
+  background: rgba(0,212,255,0.04);
+}
+
+.hotspot-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}

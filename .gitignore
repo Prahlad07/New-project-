@@ -15,6 +15,7 @@ frontend/.env
 
 # Build outputs
 frontend/build/
+frontend/dist/
 dist/
 *.egg-info/
 

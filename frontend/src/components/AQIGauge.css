@@ -1,0 +1,34 @@
+.aqi-gauge {
+  position: relative;
+  display: inline-block;
+}
+
+.gauge-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 10%;
+}
+
+.gauge-value {
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.gauge-level {
+  color: var(--text-secondary);
+  font-weight: 600;
+  margin-top: 2px;
+  text-align: center;
+}
+
+.gauge-label {
+  color: var(--text-muted);
+  margin-top: 2px;
+}
